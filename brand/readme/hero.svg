@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="238" viewBox="0 0 860 238" fill="none">
+  <defs>
+    <linearGradient id="spec" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#efb452"/>
+      <stop offset="50%" stop-color="#7ca6f5"/>
+      <stop offset="100%" stop-color="#a7a1e9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#7ca6f5" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#a7a1e9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#06101f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#233554" fill-opacity="0.45"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect width="860" height="238" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="860" height="238" fill="#06101f"/>
+    <rect width="860" height="238" fill="url(#glow)"/>
+    <rect x="490" y="0" width="370" height="238" fill="url(#dots)"/>
+    <rect x="0" y="0" width="860" height="3" fill="url(#spec)"/>
+
+    <rect x="36" y="22" width="3.5" height="38" rx="1.75" fill="#efb452"/>
+    <text x="49" y="42" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.3">unmask</text>
+    <text x="49" y="58" fill="#efb452" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.3">NETSTAR LABS  ·  UTS-39 HOMOGRAPHS</text>
+    <text x="36" y="98" fill="#f4f3f0" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">Confusable skeletons,</text>
+    <text x="36" y="131" fill="#efb452" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">zero external deps.</text>
+    <text x="36" y="159" fill="#b8c4d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Detect Unicode homographs in pure Go via UTS-39 skeleton folding and</text>
+    <text x="36" y="178" fill="#b8c4d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">MixedScript script signals — tables generated from Unicode 17.0.0.</text>
+
+    <g transform="translate(36, 196)">
+      <rect x="0" y="0" width="89" height="24" rx="12" fill="#162540" stroke="#233554"/>
+      <circle cx="14" cy="12" r="3.5" fill="#efb452"/>
+      <text x="25" y="16" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Go 1.24+</text>
+      <rect x="99" y="0" width="119" height="24" rx="12" fill="#162540" stroke="#233554"/>
+      <circle cx="113" cy="12" r="3.5" fill="#19c99a"/>
+      <text x="124" y="16" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Unicode 17.0.0</text>
+      <rect x="228" y="0" width="124" height="24" rx="12" fill="#162540" stroke="#233554"/>
+      <circle cx="242" cy="12" r="3.5" fill="#7ca6f5"/>
+      <text x="253" y="16" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">0 External Deps</text>
+      <rect x="362" y="0" width="100" height="24" rx="12" fill="#162540" stroke="#233554"/>
+      <circle cx="376" cy="12" r="3.5" fill="#a7a1e9"/>
+      <text x="387" y="16" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Apache-2.0</text>
+    </g>
+    <g transform="translate(528, 38)">
+      <rect x="0" y="0" width="296" height="162" rx="12" fill="#0a1525" fill-opacity="0.92" stroke="#233554"/>
+      <text x="16" y="24" fill="#8999b5" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">UTS-39 MATCH</text>
+      <line x1="16" y1="34" x2="280" y2="34" stroke="#233554" stroke-width="1"/>
+
+      <rect x="16" y="54" width="76" height="44" rx="8" fill="#0f1d33" stroke="#364f7a"/>
+      <text x="54" y="73" text-anchor="middle" fill="#efb452" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">U-LABEL</text>
+      <text x="54" y="88" text-anchor="middle" fill="#b8c4d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">NFC host</text>
+
+      <line x1="92" y1="76" x2="112" y2="76" stroke="#efb452" stroke-width="1.5"/>
+      <polygon points="112,72 119,76 112,80" fill="#efb452"/>
+
+      <rect x="120" y="46" width="80" height="60" rx="8" fill="#0f1d33" stroke="url(#spec)" stroke-width="1.5"/>
+      <text x="160" y="70" text-anchor="middle" fill="#f4f3f0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">SKELETON</text>
+      <text x="160" y="85" text-anchor="middle" fill="#7ca6f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">MA + fold</text>
+      <text x="160" y="97" text-anchor="middle" fill="#a7a1e9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">MixedScript</text>
+
+      <line x1="200" y1="76" x2="218" y2="76" stroke="#a7a1e9" stroke-width="1.5"/>
+      <polygon points="218,72 225,76 218,80" fill="#a7a1e9"/>
+
+      <rect x="226" y="54" width="54" height="44" rx="8" fill="#0f1d33" stroke="#364f7a"/>
+      <text x="253" y="73" text-anchor="middle" fill="#19c99a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">JOIN</text>
+      <text x="253" y="88" text-anchor="middle" fill="#b8c4d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">brand hit</text>
+
+      <rect x="16" y="120" width="264" height="26" rx="6" fill="#06101f" stroke="#233554"/>
+      <circle cx="30" cy="133" r="3" fill="#19c99a"/>
+      <text x="41" y="137" fill="#b8c4d9" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">clustering JOIN index · never a key</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="237" rx="14" stroke="#233554"/>
+</svg>

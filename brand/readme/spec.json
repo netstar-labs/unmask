@@ -1,0 +1,128 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "extends": "../theme.json",
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "unmask",
+    "eyebrow": "NETSTAR LABS  ·  UTS-39 HOMOGRAPHS",
+    "headline": [
+      "Confusable skeletons,",
+      "zero external deps."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": "Detect Unicode homographs in pure Go via UTS-39 skeleton folding and MixedScript script signals — tables generated from Unicode 17.0.0.",
+    "chips": [
+      { "label": "Go 1.24+", "accent": "cyan" },
+      { "label": "Unicode 17.0.0", "accent": "teal" },
+      { "label": "0 External Deps", "accent": "blue" },
+      { "label": "Apache-2.0", "accent": "violet" }
+    ],
+    "schematic": {
+      "title": "UTS-39 MATCH",
+      "left": { "title": "U-LABEL", "sub": "NFC host" },
+      "center": { "title": "SKELETON", "sub1": "MA + fold", "sub2": "MixedScript" },
+      "right": { "title": "JOIN", "sub": "brand hit" },
+      "status": "clustering JOIN index · never a key",
+      "status_accent": "teal"
+    }
+  },
+  "nav": [
+    { "label": "Load-Bearing Rule", "url": "#the-load-bearing-rule", "accent": "amber" },
+    { "label": "Where It Fits", "url": "#where-it-fits", "accent": "blue" },
+    { "label": "Documentation", "url": "#documentation", "accent": "cyan" },
+    { "label": "Layout", "url": "#layout", "accent": "teal" },
+    { "label": "Regenerate", "url": "#regenerating-on-a-new-unicode-release", "accent": "violet" }
+  ],
+  "cards": [
+    {
+      "eyebrow": "CONFUSABLES  ·  JOIN GUARD",
+      "title": "Whole & Mixed-Script Homographs",
+      "accent": "cyan",
+      "url": "#the-load-bearing-rule",
+      "lines": "Catches Cyrillic-for-Latin whole-script look-alikes via Confusable(cand, brand) plus MixedScript script-mixing signals.",
+      "footer": "UNMASK.GO  ·  APP/UNMASK CLI"
+    },
+    {
+      "eyebrow": "UTS-39 VS UTS-46  ·  NO MIGRATION",
+      "title": "Generated Unicode 17.0 Tables",
+      "accent": "teal",
+      "url": "#where-it-fits",
+      "lines": "Skeletons are JOIN indices, never stored lookup keys — regenerate tables.go freely on every new Unicode release.",
+      "footer": "INTERNAL/GEN  ·  TABLES.GO"
+    }
+  ],
+  "blocks": {
+    "sec-rule": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "the-load-bearing-rule",
+      "index": "01",
+      "eyebrow": "MANY-TO-ONE JOIN INDEX",
+      "title": "The Load-Bearing Rule",
+      "meta": "CONFUSABLE() + MIXEDSCRIPT()",
+      "accent": "amber"
+    },
+    "sec-fits": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "where-it-fits",
+      "index": "02",
+      "eyebrow": "OPPOSITE DISCIPLINES",
+      "title": "Where It Fits",
+      "meta": "UTS-46 PIN VS UTS-39 SKELETON",
+      "accent": "blue"
+    },
+    "unmask-split-table": {
+      "type": "table",
+      "variant": "booktabs",
+      "caption": "TABLE 1 — UTS-46 LOOKUP KEYS VS UTS-39 CONFUSABLE SKELETONS",
+      "copy_fallback": true,
+      "columns": [
+        { "label": "Property", "style": "mono" },
+        { "label": "UTS-46 Tool (idna)", "style": "sans" },
+        { "label": "unmask (UTS-39)", "style": "sans" }
+      ],
+      "rows": [
+        ["produces", "A-label lookup key", "skeleton (clustering index)"],
+        ["is a key?", "yes", "never — JOIN index only"],
+        ["tables", "vendored, pinned", "generated, updated freely"]
+      ]
+    },
+    "sec-docs": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "documentation",
+      "index": "03",
+      "eyebrow": "GUIDES & EXAMPLES",
+      "title": "Documentation",
+      "meta": "DOCS/ + EXAMPLE/",
+      "accent": "cyan"
+    },
+    "sec-layout": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "layout",
+      "index": "04",
+      "eyebrow": "SOURCE MAP",
+      "title": "Layout",
+      "meta": "UNMASK.GO · TABLES.GO · CLI",
+      "accent": "teal"
+    },
+    "sec-regen": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "regenerating-on-a-new-unicode-release",
+      "index": "05",
+      "eyebrow": "TABLE GENERATOR",
+      "title": "Regenerating on a New Unicode Release",
+      "meta": "GO RUN ./INTERNAL/GEN",
+      "accent": "violet"
+    }
+  }
+}
