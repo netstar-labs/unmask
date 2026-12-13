@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "palette": "github-slate",
+  "palette_overrides": {
+    "bg": "#06101f",
+    "card": "#0a1525",
+    "subcard": "#0f1d33",
+    "chip": "#162540",
+    "border": "#233554",
+    "border_light": "#364f7a",
+    "fg": "#f4f3f0",
+    "muted": "#b8c4d9",
+    "dim": "#8999b5",
+    "cyan": "#efb452",
+    "blue": "#7ca6f5",
+    "violet": "#a7a1e9",
+    "teal": "#19c99a",
+    "amber": "#d4a94f",
+    "coral": "#f766a3"
+  },
+  "light_palette": "warm-paper",
+  "light_palette_overrides": {
+    "bg": "#f4f3f0",
+    "card": "#ffffff",
+    "subcard": "#ebe9e3",
+    "chip": "#e2dfd7",
+    "border": "#d1cdc2",
+    "border_light": "#b5afa0",
+    "fg": "#111c35",
+    "muted": "#3f4d66",
+    "dim": "#526078",
+    "cyan": "#8a5e08",
+    "blue": "#212355",
+    "violet": "#563bd4",
+    "teal": "#0c6e54",
+    "amber": "#8a5200",
+    "coral": "#b81458"
+  }
+}

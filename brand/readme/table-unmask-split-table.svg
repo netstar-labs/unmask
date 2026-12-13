@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="226" viewBox="0 0 860 226" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="225" rx="10" fill="#06101f" stroke="#233554" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#f4f3f0" stroke-opacity="0.72" stroke-width="1.5"/>
+    <rect x="0" y="0" width="32" height="2" fill="#efb452"/>
+    <text x="0.0" y="24" text-anchor="start" fill="#8999b5" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">PROPERTY</text>
+    <text x="227.0" y="24" text-anchor="start" fill="#8999b5" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">UTS-46 TOOL (IDNA)</text>
+    <text x="519.0" y="24" text-anchor="start" fill="#8999b5" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">UNMASK (UTS-39)</text>
+    <line x1="0" y1="35.5" x2="820" y2="35.5" stroke="#364f7a" stroke-width="1"/>
+    <text x="0.0" y="62" text-anchor="start" fill="#f4f3f0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">produces</text>
+    <text x="227.0" y="62" text-anchor="start" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">A-label lookup key</text>
+    <text x="519.0" y="62" text-anchor="start" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">skeleton (clustering index)</text>
+    <line x1="0" y1="78.5" x2="820" y2="78.5" stroke="#233554" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="104" text-anchor="start" fill="#f4f3f0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">is a key?</text>
+    <text x="227.0" y="104" text-anchor="start" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">yes</text>
+    <text x="519.0" y="104" text-anchor="start" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">never — JOIN index only</text>
+    <line x1="0" y1="120.5" x2="820" y2="120.5" stroke="#233554" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="146" text-anchor="start" fill="#f4f3f0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">tables</text>
+    <text x="227.0" y="146" text-anchor="start" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">vendored, pinned</text>
+    <text x="519.0" y="146" text-anchor="start" fill="#f4f3f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">generated, updated freely</text>
+    <line x1="0" y1="162.75" x2="820" y2="162.75" stroke="#f4f3f0" stroke-opacity="0.72" stroke-width="1.5"/>
+    <text x="0" y="184" fill="#8999b5" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">TABLE 1 — UTS-46 LOOKUP KEYS VS UTS-39 CONFUSABLE SKELETONS</text>
+  </g>
+</svg>
